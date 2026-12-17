@@ -28,8 +28,8 @@ bot.setWebHook(`${URL}/bot${TOKEN}`);
 function getWelcomeMessage() {
     return {
         type: 'photo',
-        media: 'https://i.postimg.cc/VL8y0t7J/img6.jpg',
-        caption: `🙈 *SHORGELY BURGOS😈*
+        media: 'https://res.cloudinary.com/dr9nnbukz/image/upload/v1797546186/img2.jpg',
+        caption: `🙈 *JESSICA NATHALIA😈*
 
 🔥 **𝗦𝗨𝗦𝗖𝗥𝗜𝗕𝗘𝗧𝗘😉 SEMANA PROMOCIONAL🔥**
 
@@ -39,7 +39,7 @@ Hola, me alegro de que finalmente me hayas encontrado 🔥🔥
 Vamos al grano, ambos sabemos por qué estás aquí jeje 😏  
 Y sí, la pasarás increíble en mi VIP 🫣🔥
 
-💙 ** CON UNA PROPINA DE 16,50 DÓLARES**  
+💙 ** CON UNA PROPINA DE 20 DÓLARES**  
 Seras parte de mi comunidad mas especial,
 Desbloqueas fotos y videos MUY exclusivos 🔥
 
@@ -104,7 +104,7 @@ bot.on('callback_query', async (query) => {
             await bot.editMessageMedia(
                 {
                     type: 'photo',
-                      media: 'https://i.postimg.cc/VL8y0t7J/img6.jpg',
+                      media: 'https://res.cloudinary.com/dr9nnbukz/image/upload/v1797546186/img2.jpg',
                     caption: `𝗛𝗢𝗟𝗜 💕🔥
 TODOS MIS MÉTODOS DE PAGO 🥰
 
@@ -132,8 +132,8 @@ TODOS MIS MÉTODOS DE PAGO 🥰
             await bot.editMessageMedia(
                 {
                     type: 'photo',
-                      media: 'https://i.postimg.cc/LsWdSd15/Screenshot-20260526-144553-Gallery.jpg',
-                    caption: `🇧🇴 *PAGA 150 BS*
+                      media: 'https://res.cloudinary.com/dr9nnbukz/image/upload/v1797546121/WhatsApp_Image_2026-12-17_at_14.25.02.jpg',
+                    caption: `🇧🇴 *PAGA 200 BS*
 
 📌 Saca una captura y pagalo por tu banca  
 ⬇️ Envía el comprobante de recibo de pago⬇️`,
@@ -162,7 +162,7 @@ TODOS MIS MÉTODOS DE PAGO 🥰
                     media: 'https://i.postimg.cc/5y4rgHF9/depositphotos-220680152-stock-illustration-paypal-logo-printed-white-paper.jpg',
                     caption: `💳 **PAGO POR PAYPAL**
 
-📌 Monto: **16,50 USD**
+📌 Monto: **20 USD**
 📧 \`alejandrohinojosasoria237@gmail.com\`
 
 Envía tu captura después del pago 💎`,
@@ -191,7 +191,7 @@ Envía tu captura después del pago 💎`,
                     media: 'https://i.postimg.cc/NMF1X4FH/Screenshot_20260213_110627_Chrome.jpg',
                     caption: `💳 **SUSCRIPCIÓN CON TARJETA**
 
-La suscripción por tarjeta es de **16,50 USD**  
+La suscripción por tarjeta es de **20 USD**  
 
 **Pasos para pagar:**
 
@@ -225,7 +225,7 @@ La suscripción por tarjeta es de **16,50 USD**
                     media: 'https://i.postimg.cc/CKtg2Szr/qr-image-1782236712160.png',
                     caption: `💳 **PAGO POR BINANCE**
 
-📌 Monto: **16.50 USDT**
+📌 Monto: **20 USDT**
 
 Envía tu captura después del pago 💎`,
                 },
